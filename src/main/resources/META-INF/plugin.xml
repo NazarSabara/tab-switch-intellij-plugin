@@ -1,0 +1,22 @@
+<idea-plugin>
+    <id>com.ns.tab-switch-plugin</id>
+    <name>TabSwitchPlugin</name>
+
+    <vendor>NS</vendor>
+
+    <description>Displays a list of open tabs and allows closing them.</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <actions>
+        <action id="TabSwitcherAction"
+                class="com.ns.tabswitchplugin.TabSwitchAction"
+                text="Tab Switcher"
+                description="Show open tabs and manage them.">
+            <keyboard-shortcut keymap="$default" first-keystroke="alt T" second-keystroke="T"/>
+        </action>
+    </actions>
+    <extensions defaultExtensionNs="com.intellij">
+
+    </extensions>
+</idea-plugin>
